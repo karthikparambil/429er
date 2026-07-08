@@ -1,4 +1,4 @@
-# 429er — Rate Limit Testing & Audit Tool
+# 429er - Rate Limit Testing & Audit Tool
 
 `429er` is a lightweight, concurrent Bash tool designed for security engineers and penetration testers to assess, audit, and verify rate-limiting controls on web endpoints. 
 
@@ -21,13 +21,29 @@ It generates structured, evidence-based reports in **Text**, **JSON**, and **CSV
 
 ## 🛠️ Installation & Dependencies
 
-`429er` utilizes standard system utilities. Ensure you have the following installed:
-- `curl`
-- `jq`
-- `bc`
+`429er` utilizes standard system utilities. You can install the required dependencies (`curl`, `jq`, `bc`) using the package manager for your operating system:
 
-Make the script executable:
+#### Ubuntu / Debian / Kali Linux:
 ```bash
+sudo apt update && sudo apt install curl jq bc -y
+```
+
+#### CentOS / RedHat / Fedora:
+```bash
+sudo dnf install curl jq bc -y
+```
+
+#### macOS (via Homebrew):
+```bash
+brew install curl jq bc
+```
+
+### Installation
+
+Clone the repository and make the script executable:
+```bash
+git clone https://github.com/karthikparambil/429er.git
+cd 429er
 chmod +x 429er.sh
 ```
 
