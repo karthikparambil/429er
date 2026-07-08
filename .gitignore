@@ -1,0 +1,5 @@
+# Reports and generated logs
+429er_reports/
+ratelimit_reports/
+/tmp/429er_lock.*
+/tmp/ratelimit_lock.*
