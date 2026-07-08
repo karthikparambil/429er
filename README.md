@@ -6,7 +6,7 @@ It generates structured, evidence-based reports in **Text**, **JSON**, and **CSV
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Concurrent Auditing**: Multi-threaded request dispatching via concurrent bash jobs.
 - **Smart Throttling Detection**: Monitors response codes and identifies exactly which request triggered the first block.
@@ -19,7 +19,7 @@ It generates structured, evidence-based reports in **Text**, **JSON**, and **CSV
 
 ---
 
-## 🛠️ Installation & Dependencies
+## Installation & Dependencies
 
 `429er` utilizes standard system utilities. You can install the required dependencies (`curl`, `jq`, `bc`) using the package manager for your operating system:
 
@@ -49,7 +49,7 @@ chmod +x 429er.sh
 
 ---
 
-## 📖 Usage & Options
+## Usage & Options
 
 ```bash
 ./429er.sh -u <URL> [options]
@@ -77,7 +77,7 @@ chmod +x 429er.sh
 
 ---
 
-## 💡 Examples
+## Examples
 
 ### 1. Basic Rate-Limit Check
 Send 50 GET requests (5 concurrently) to check if rate-limiting is implemented:
@@ -105,7 +105,7 @@ Wait 1.5 seconds between batches of concurrent requests and consider `503 Servic
 
 ---
 
-## 📊 Report Generation
+## Report Generation
 
 All runs generate three files in the output directory (default: `./429er_reports/`):
 
@@ -125,6 +125,6 @@ All runs generate three files in the output directory (default: `./429er_reports
 
 ---
 
-## ⚖️ License & Disclaimer
+## License & Disclaimer
 
 This tool is designed strictly for authorized penetration testing, security audits, and educational purposes. Do not run it against systems you do not have explicit, written permission to test.
