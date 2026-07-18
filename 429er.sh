@@ -55,7 +55,7 @@ ${BOLD}Options:${RESET}
   -h                   Show this help
 
 ${BOLD}Examples:${RESET}
-  $0 -u https://bank.offenso.local/api/login -m POST -d '{"user":"a","pass":"b"}' -n 100 -p 10
+  $0 -u https://target.com/api/login -m POST -d '{"user":"a","pass":"b"}' -n 100 -p 10
   $0 -u https://target.com/api/otp/verify -m POST -d 'otp=1234' -n 200 -i -v
   $0 -u https://target.com/reset-password -m POST -d 'email=test@test.com' -n 50 -H "Content-Type: application/json"
 EOF
